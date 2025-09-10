@@ -11,3 +11,36 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+.light-head{
+  height: 400px;
+  width: 100px;
+  color: black;
+  border: 1px solid black;
+}
+.light-body{
+  height: 400px;
+  width: 20px;
+ color: black;
+  border: 1px solid black;
+}
+.single-light{
+    width: 25px;
+    height: 25px;
+    border-radius: 25px;
+
+}
+
+.light-red{
+  background-color: red;
+}
+.light-yellow{
+  background-color: yellow;
+}
+.light-green{
+  background-color: green;
+}
+.traffic-light{
+  display: flex;
+  flex-direction: column;
+
+}
